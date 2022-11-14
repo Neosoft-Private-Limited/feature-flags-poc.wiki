@@ -21,3 +21,5 @@ We can add Feature Management to any of the projects locally.
     "FeatureB": false
   }
 ```
+
+Step 4: Enable the feature flags at the controller or action level, use the FeatureGate attribute.
