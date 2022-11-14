@@ -4,7 +4,7 @@ Feature flags are built upon conditional logic that control visibility of functi
 
 **Other use cases for feature flags include:**
 
-Restrict premium functionality to specific customer groups willing to pay higher subscription fees.
-Stabilize a system by quickly deactivating a problem feature, avoiding the risks of a rollback or immediate hotfix.
-Disable an optional feature with high resource consumption during peak usage periods.
-Conduct experimental feature releases to small user segments to validate feasibility and popularity.
+* Restrict premium functionality to specific customer groups willing to pay higher subscription fees.
+* Stabilize a system by quickly deactivating a problem feature, avoiding the risks of a rollback or immediate hotfix.
+* Disable an optional feature with high resource consumption during peak usage periods.
+* Conduct experimental feature releases to small user segments to validate feasibility and popularity.
