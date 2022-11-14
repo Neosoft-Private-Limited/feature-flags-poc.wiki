@@ -13,7 +13,7 @@ We can add Feature Management to any of the projects locally.
 
 **Step 3:** Adding feature flags to the configuration.
 
-_ Add the name Add the feature flags to the appsettings.json file under FeatureManagement _
+  _Add the name Add the feature flags to the appsettings.json file under FeatureManagement_
 
 ``` bash
 "FeatureManagement": {
