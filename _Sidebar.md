@@ -4,5 +4,5 @@
 * [Local](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Local)
 ### [Filters](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Percentage-Filter)
 * [Percentage Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Percentage-Filter)
-* [TimeWindow Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
+* [TimeWindow Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/TimeWindow-Filter)
 * [Targeting Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
