@@ -7,6 +7,6 @@ We can add Feature Management to any of the projects locally.
 
 **Step 2:** Add the Feature Management Service to the Program.cs
 
-bash ```
+ ``` bash
  builder.Services.AddFeatureManagement();
  ```
