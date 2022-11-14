@@ -8,3 +8,7 @@ Feature flags are built upon conditional logic that control visibility of functi
 * Stabilize a system by quickly deactivating a problem feature, avoiding the risks of a rollback or immediate hotfix.
 * Disable an optional feature with high resource consumption during peak usage periods.
 * Conduct experimental feature releases to small user segments to validate feasibility and popularity.
+
+**Here is an image to demonstrate feature flag**
+
+![Feature Flagging Diagram](https://user-images.githubusercontent.com/92291258/201641011-c58c3271-1f14-4a2e-af2a-3f5843458748.png)
