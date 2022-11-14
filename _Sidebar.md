@@ -1,7 +1,7 @@
 # [Home](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
 ### [Setup](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
 * [Cloud](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
-* [Local](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
+* [Local](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Local)
 ### [Filters](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
 * [Percentage Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
 * [TimeWindow Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
