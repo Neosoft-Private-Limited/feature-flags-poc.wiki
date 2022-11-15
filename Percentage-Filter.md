@@ -1,8 +1,8 @@
 ## Percentage Filter
 
-PercentageFilter enables the feature flag based on a percentage.
+**_PercentageFilter_** enables the feature flag based on a percentage.
 
-**Steps to add the Percentage Filter**
+**Steps to add the _Percentage Filter_**
 
 **Step 1:** Registering a feature filter
 
@@ -16,7 +16,7 @@ services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 ![AzureFlags](https://user-images.githubusercontent.com/87525401/201849939-09f92a85-91bf-4aa1-ab76-06f9a984a06b.png)
 
 
-*  _Check the Use feature filter checkbox and select Custom. In the Name field, Microsoft.Percentage._
+*  _Check the Use feature filter checkbox and select Custom. In the Name field, **Microsoft.Percentage**._
 ![PercentageAzure](https://user-images.githubusercontent.com/87525401/201851697-e038acd5-7b2e-4089-94fd-c7ceaf44ab0a.png)
 
  * _Click the context menu next to the feature filter name. Click Edit filter parameters._
