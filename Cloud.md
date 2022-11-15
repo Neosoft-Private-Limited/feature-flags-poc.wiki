@@ -21,3 +21,72 @@ _To add a new feature flag these are some steps we need to follow_ -
 _**then fill the details and click apply**_
 
 ![create form](https://user-images.githubusercontent.com/92291258/201833580-a7db8040-8583-40fd-aefd-b59c946e2dc9.png)
+
+**We need some configurations in our .Net Core app** -
+
+* _**nuget**_  package
+
+```bash 
+Microsoft.Azure.AppConfiguration.AspNetCore
+```
+
+* _**Connection String**_
+
+To find the connection string go to _**Access keys**_ section on azure app configuration and copy the connection string provided
+
+![connection string azure](https://user-images.githubusercontent.com/92291258/201893374-77d8cb7b-e1e7-4101-8923-043182187069.png)
+
+Paste this _**connection string**_ in _**secret.json**_ like this
+
+```bash
+{
+  "ConnectionStrings:AppConfig": "Endpoint=https://testresource123.azconfig.io;Id=mK9v-li-s0:TM0ICbtYYTRh4whFhe+X;Secret=0re+KsyYnqhpdxT+hGW/p/rFwcEpgKKUlS+Yxb1dJ6I="
+}
+ ```
+
+* Add configurations in _**program.cs**_
+
+```bash
+ var connection = settings.GetConnectionString("AppConfig");
+                config.AddAzureAppConfiguration(options =>
+                    options.Connect(connection).UseFeatureFlags(featureFlagOptions =>
+                    {
+                        featureFlagOptions.CacheExpirationInterval = TimeSpan.FromMinutes(5);
+                    }));
+
+ ```
+
+```bash
+builder.Services.AddAzureAppConfiguration();
+
+```
+
+```bash
+builder.Services.AddFeatureManagement()
+    .AddFeatureFilter<TargetingFilter>()   //for TargetingFilter
+    .AddFeatureFilter<PercentageFilter>()  //for PercentageFilter
+    .AddFeatureFilter<TimeWindowFilter>()  //for TimeWindowFilter
+```
+
+* Create a class with all the features we have created on azure to access features in our application
+
+```bash 
+ public enum MyFeatureFlags
+    {
+        FeatureA,
+        FeatureB
+    }
+```
+
+* Add this configuration in your controller to use that
+
+```bash 
+ public class FeatureAController : Controller
+    {
+        [FeatureGate(MyFeatureFlags.FeatureA)]
+        public IActionResult Index()
+        {
+            return View();
+        }
+    }
+```
