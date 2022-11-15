@@ -1,5 +1,5 @@
 ## Local Setup
-We can add Feature Management to any of the projects locally.
+We can add Feature Management to any of the projects locally without using the cloud.
 
 **Steps to setup Feature Management locally**
 
