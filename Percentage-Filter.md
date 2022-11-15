@@ -5,5 +5,7 @@ A conditional feature flag allows the feature flag to be enabled or disabled dyn
 **The Microsoft.FeatureManagement library includes three feature filters:**
 
 **PercentageFilter** enables the feature flag based on a percentage.
+
 **TimeWindowFilter** enables the feature flag during a specified window of time.
+
 **TargetingFilter** enables the feature flag for specified users and groups.
