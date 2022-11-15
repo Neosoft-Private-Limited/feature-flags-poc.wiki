@@ -23,3 +23,16 @@ We can add Feature Management to any of the projects locally.
 ```
 
 **Step 4:** Enable the feature flags at the controller or action level, use the FeatureGate attribute.
+
+  _Add the attribute on the controller._
+ 
+``` bash
+ [FeatureGate(MyFeatureFlags.FeatureB)]
+    public class FeatureBController: Controller
+    {
+        public IActionResult Index()
+        {
+            return View();
+        }
+    }
+```
