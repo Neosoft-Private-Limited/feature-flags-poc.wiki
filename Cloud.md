@@ -7,12 +7,14 @@ The Feature Manager in the Azure portal for App Configuration provides a UI for 
 _To add a new feature flag these are some steps we need to follow_ -
 
 1. Create App Configuration-
-Search app configuration and click create new then enter details and click _**review+create**_
 
-[![AzureAPIM3](https://user-images.githubusercontent.com/80381121/201322481-f99ed2b1-7c3a-4296-8355-494a4a7bbd0a.png)](https://user-images.githubusercontent.com/92291258/201838047-e72430b3-629f-438b-bfb1-7df0f4fedea6.mp4)
+**Search app configuration and click create new then enter details and click _**review+create**_**
 
-2. Create Feature Flag
-Open an Azure App Configuration store which we just created, select **Feature Manager > +Add.**
+[![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/92291258/201838047-e72430b3-629f-438b-bfb1-7df0f4fedea6.mp4)
+
+2. Create Feature Flag-
+
+**Open an Azure App Configuration store which we just created, select **Feature Manager > +Add.****
 
 ![feature manager create](https://user-images.githubusercontent.com/92291258/201833578-f8266061-3427-4d1f-be6c-24bc549a44c5.png)
 
