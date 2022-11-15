@@ -10,7 +10,7 @@ _To add a new feature flag these are some steps we need to follow_ -
 
 **Search app configuration and click create new then enter details and click _**review+create**_**
 
-[![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/92291258/201838047-e72430b3-629f-438b-bfb1-7df0f4fedea6.mp4)
+![Create-App-configuration](https://user-images.githubusercontent.com/92291258/201908523-979a41ea-3ddb-4c32-b9e0-255bf3785884.gif)
 
 **2. Create Feature Flag-**
 
