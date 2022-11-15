@@ -26,3 +26,4 @@ services.AddFeatureManagement().AddFeatureFilter<TimeWindowFilter>();
 
 _In which we apply TimeWindow Filter, we added the Start Date and Time when the feature will appear on the screen and the End Date and Time when the feature will disappear._
 
+[![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/87525401/201903126-0d1b786f-bb21-42c1-b432-dadc4393cd3f.mp4)
