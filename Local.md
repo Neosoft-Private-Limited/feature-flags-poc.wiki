@@ -42,10 +42,10 @@ We can add Feature Management to any of the projects locally.
 ``` bash
  private readonly IFeatureManager _featureManager;
 
-        public BetaController(IFeatureManagerSnapshot featureManager) =>
+        public FeatureAController(IFeatureManagerSnapshot featureManager) =>
             _featureManager = featureManager;
 
-        [FeatureGate(MyFeatureFlags.Beta)]
+        [FeatureGate(MyFeatureFlags.FeatureA)]
         public IActionResult Index()
         {
             return View();
