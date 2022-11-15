@@ -40,7 +40,9 @@ We can add Feature Management to any of the projects locally.
  _Add the attribute to the action._
 
 ``` bash
- private readonly IFeatureManager _featureManager;
+public class FeatureAController: Controller
+    {
+        private readonly IFeatureManager _featureManager;
 
         public FeatureAController(IFeatureManagerSnapshot featureManager) =>
             _featureManager = featureManager;
@@ -50,4 +52,6 @@ We can add Feature Management to any of the projects locally.
         {
             return View();
         }
+
+    }
 ```
