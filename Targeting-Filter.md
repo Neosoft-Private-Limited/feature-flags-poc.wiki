@@ -73,3 +73,25 @@ services.AddSingleton<ITargetingContextAccessor, TestTargetingContextAccessor>()
 _Click on the context menu for the _**FeatureA**_ feature flag that you created in the quickstart. Click Edit._
 
 ![Edit feature A](https://user-images.githubusercontent.com/92291258/201855228-4f651899-7f19-42fb-bed0-3ca5403b2740.png)
+
+Check the Use feature filter checkbox and select _**Targeting**_.
+
+**Select the following options:**
+
+* Default percentage: 0
+* Groups: Enter a Name of contoso.com and a Percentage of 50
+* Users: test@contoso.com
+
+![Edit feature A Form](https://user-images.githubusercontent.com/92291258/201856848-97aec4cb-f3a8-4922-90ef-0b3d67c9c509.png)
+
+_**These settings result in the following behavior:**_
+
+* The feature flag is always enabled for user test@contoso.com, because test@contoso.com is listed in the Users section.
+* The feature flag is enabled for 50% of other users in the contoso.com group, because contoso.com is listed in the Groups section with a Percentage of 50.
+* The feature is always disabled for all other users, because the Default percentage is set to 0.
+
+**Step 6:** Click apply
+
+Now you can see the feature filter in set to _**targeting**_
+
+![targeting filter lbl](https://user-images.githubusercontent.com/92291258/201857892-9a322c5b-748a-4b28-b4ac-2618078076e4.png)
