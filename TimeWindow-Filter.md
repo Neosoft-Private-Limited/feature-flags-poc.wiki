@@ -7,7 +7,7 @@ TimeWindowFilter enables the feature flag during a specified window of time.
 **Step 1:** Registering a feature filter
 
 ``` bash
-services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
+services.AddFeatureManagement().AddFeatureFilter<TimeWindowFilter>();
 ```
 
 **Step 2:** Configuring a feature filter in Azure App Configuration.
