@@ -24,8 +24,7 @@ services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 
  *  _Enter a Name of Value and a Value of 50. Click Apply. Then click Apply again to save the feature flag settings._ 
 
-The Value field indicates the percentage of requests for which to enable the feature filter.
-
+  The Value field indicates the percentage of requests for which to enable the feature filter.
 
 ![PercentageValue](https://user-images.githubusercontent.com/87525401/201853181-923bc8f0-6f26-4f89-8998-5dd7f44df437.PNG)
 
