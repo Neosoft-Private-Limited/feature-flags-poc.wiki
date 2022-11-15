@@ -9,3 +9,7 @@
 ``` bash
 services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 ```
+
+**Step 2:** Configuring a feature filter in Azure App Configuration.
+
+  _Click on the context menu for the Beta feature flag that you created in the quickstart. Click Edit._
