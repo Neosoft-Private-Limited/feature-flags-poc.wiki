@@ -94,3 +94,7 @@ _**These settings result in the following behavior:**_
 
 Now you can see the feature filter in set to _**targeting**_
 ![targeting filter lbl](https://user-images.githubusercontent.com/92291258/201857892-9a322c5b-748a-4b28-b4ac-2618078076e4.png)
+
+### Demo video of Targeting Filter
+
+[![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/92291258/201904808-49501f93-1c24-41e9-8e11-a049c4316ee7.mp4)
