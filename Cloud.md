@@ -28,6 +28,7 @@ _**then fill the details and click apply**_
 
 ```bash 
 Microsoft.Azure.AppConfiguration.AspNetCore
+Microsoft.FeatureManagement.AspNetCore
 ```
 
 * _**Connection String**_
