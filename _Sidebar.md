@@ -1,6 +1,6 @@
 # [Home](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki)
-### [Setup](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Cloud)
-* [Feature management using Cloud](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Cloud)
+### [Setup](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Feature-Management-using-Cloud)
+* [Feature management using Cloud](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Feature-Management-using-Cloud)
 * [Feature management Locally without using Cloud](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Feature-Management-Locally-without-using-Cloud)
 ### [Filters](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Filters)
 * [Percentage Filter](https://github.com/NeoSOFT-Technologies/feature-flags-poc/wiki/Percentage-Filter)
