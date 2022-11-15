@@ -31,3 +31,7 @@ services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 * _On Feature Filter it has the value Custom._
 ![CustomFilter](https://user-images.githubusercontent.com/87525401/201854475-48ef35d3-fe41-48a9-bcc1-39fdb1bc9828.PNG)
 
+**Here is the small Demo.**
+
+_In which we apply a percentage filter. Feature A will appear 50% of the time on screen._
+
