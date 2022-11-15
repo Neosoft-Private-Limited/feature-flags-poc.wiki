@@ -17,3 +17,6 @@ services.AddFeatureManagement().AddFeatureFilter<TimeWindowFilter>();
 
 * _Check the Use feature filter checkbox and select TimeWindow. Fill in the Date and Time, when to activate the feature, and when to deactivate the feature._ 
 ![TimeWindow](https://user-images.githubusercontent.com/87525401/201860869-b6179996-4183-4bc3-8474-e5cd8043c4aa.PNG)
+
+* _On Feature Filter it has the value TimeWindow._
+![TimeWindow1](https://user-images.githubusercontent.com/87525401/201861479-2dc6a088-d9cf-4206-8225-5c8a5769614e.PNG)
