@@ -78,7 +78,7 @@ builder.Services.AddFeatureManagement()
     }
 ```
 
-* Add this configuration in your controller to use that
+* We can use features in our controller this this
 
 ```bash 
  public class FeatureAController : Controller
