@@ -1,8 +1,8 @@
 ## TimeWindow Filter
 
-TimeWindowFilter enables the feature flag during a specified window of time.
+**_TimeWindowFilter_** enables the feature flag during a specified window of time.
 
-**Steps to add the TimeWindow Filter**
+**Steps to add the _TimeWindow Filter_**
 
 **Step 1:** Registering a feature filter
 
@@ -15,7 +15,7 @@ services.AddFeatureManagement().AddFeatureFilter<TimeWindowFilter>();
  *  _Click on the context menu for the FeatureA feature flag that you created in the quickstart. Click Edit._
 ![AzureFlags](https://user-images.githubusercontent.com/87525401/201849939-09f92a85-91bf-4aa1-ab76-06f9a984a06b.png)
 
-* _Check the Use feature filter checkbox and select TimeWindow. Fill in the Date and Time, when to activate the feature, and when to deactivate the feature._ 
+* _Check the Use feature filter checkbox and select **TimeWindow**. Fill in the Date and Time, when to activate the feature, and when to deactivate the feature._ 
 ![TimeWindow](https://user-images.githubusercontent.com/87525401/201860869-b6179996-4183-4bc3-8474-e5cd8043c4aa.PNG)
 
 * _On Feature Filter it has the value TimeWindow._
