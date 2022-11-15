@@ -35,3 +35,4 @@ services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 
 _In which we apply a percentage filter. Feature A will appear 50% of the time on screen._
 
+[![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/87525401/201895359-44ae82f8-782b-4aab-8e26-a825a734e31e.mp4)
