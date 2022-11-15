@@ -14,3 +14,6 @@ services.AddFeatureManagement().AddFeatureFilter<PercentageFilter>();
 
   _Click on the context menu for the Beta feature flag that you created in the quickstart. Click Edit._
 ![AzureFlags](https://user-images.githubusercontent.com/87525401/201849939-09f92a85-91bf-4aa1-ab76-06f9a984a06b.png)
+
+ _Check the Use feature filter checkbox and select Custom. In the Name field, Microsoft.Percentage._
+![PercentageAzure](https://user-images.githubusercontent.com/87525401/201851697-e038acd5-7b2e-4089-94fd-c7ceaf44ab0a.png)
