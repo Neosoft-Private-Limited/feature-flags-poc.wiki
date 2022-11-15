@@ -97,4 +97,6 @@ Now you can see the feature filter in set to _**targeting**_
 
 ### Demo video of Targeting Filter
 
+user1 and user2 both are in contoso group and 50% of the users will be able to see feature and 50% will not, in out demo user1 is able to see the feature and user2 is not able to see.
+
 [![thumbnail](https://user-images.githubusercontent.com/92291258/201840320-4d580f67-ebe5-4c51-aaa2-d812a6996517.png)](https://user-images.githubusercontent.com/92291258/201904808-49501f93-1c24-41e9-8e11-a049c4316ee7.mp4)
