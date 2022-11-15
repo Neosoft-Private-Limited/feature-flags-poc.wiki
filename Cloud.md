@@ -79,7 +79,7 @@ builder.Services.AddFeatureManagement()
     }
 ```
 
-* We can use features in our controller this this
+* We can use features in our controller like this
 
 ```bash 
  public class FeatureAController : Controller
@@ -90,4 +90,14 @@ builder.Services.AddFeatureManagement()
             return View();
         }
     }
+```
+
+* We can use features in our views using feature tag
+
+```bash 
+ <feature name="FeatureA">
+       <li class="nav-item">
+             <a class="nav-link text-dark" asp-area="" asp-controller="FeatureA" asp-action="Index">FeatureA</a>
+       </li>
+ </feature>
 ```
