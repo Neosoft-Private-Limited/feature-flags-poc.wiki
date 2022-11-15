@@ -36,3 +36,18 @@ We can add Feature Management to any of the projects locally.
         }
     }
 ```
+
+ _Add the attribute to the action._
+
+``` bash
+ private readonly IFeatureManager _featureManager;
+
+        public BetaController(IFeatureManagerSnapshot featureManager) =>
+            _featureManager = featureManager;
+
+        [FeatureGate(MyFeatureFlags.Beta)]
+        public IActionResult Index()
+        {
+            return View();
+        }
+```
