@@ -1,6 +1,6 @@
 ## Percentage Filter
 
-**PercentageFilter** enables the feature flag based on a percentage.
+PercentageFilter enables the feature flag based on a percentage.
 
 **Steps to add the Percentage Filter**
 
