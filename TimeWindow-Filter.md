@@ -20,3 +20,9 @@ services.AddFeatureManagement().AddFeatureFilter<TimeWindowFilter>();
 
 * _On Feature Filter it has the value TimeWindow._
 ![TimeWindow1](https://user-images.githubusercontent.com/87525401/201861479-2dc6a088-d9cf-4206-8225-5c8a5769614e.PNG)
+
+
+**Here is a small Demo.**
+
+_In which we apply TimeWindow Filter, we added the Start Date and Time when the feature will appear on the screen and the End Date and Time when the feature will disappear._
+
