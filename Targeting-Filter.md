@@ -93,5 +93,4 @@ _**These settings result in the following behavior:**_
 **Step 6:** Click apply
 
 Now you can see the feature filter in set to _**targeting**_
-
 ![targeting filter lbl](https://user-images.githubusercontent.com/92291258/201857892-9a322c5b-748a-4b28-b4ac-2618078076e4.png)
